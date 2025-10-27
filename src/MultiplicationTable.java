@@ -42,7 +42,35 @@ public class MultiplicationTable {
     }
 
     // Метод для вывода таблицы с выделением квадратов чисел
-   
+    public static void printSquaresTable() {
+        System.out.println("\n=== ТАБЛИЦА С ВЫДЕЛЕНИЕМ КВАДРАТОВ ===");
+
+        System.out.printf("%4s", "|");
+        for (int i = 1; i <= 10; i++) {
+            System.out.printf("%4d", i);
+        }
+        System.out.println();
+
+        System.out.printf("%4s", "|");
+        for (int i = 1; i <= 10; i++) {
+            System.out.printf("%4s", "----");
+        }
+        System.out.println();
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.printf("%2d |", i);
+            for (int j = 1; j <= 10; j++) {
+                if (i == j) {
+                    // Квадраты чисел выделяем звёздочками
+                    System.out.printf("%2d* ", i * j);
+                } else {
+                    System.out.printf("%4d", i * j);
+                }
+            }
+            System.out.println();
+        }
+        System.out.println("* - квадрат числа");
+    }
 
     // Метод для интерактивного меню
     public static void showMenu() {
